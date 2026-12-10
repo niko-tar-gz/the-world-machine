@@ -6,4 +6,4 @@ broken
 
 you can auth with servers, though it only works with rift creds and youre all by yourself
 
-originally made in early 2023
+originally made in early 2026
